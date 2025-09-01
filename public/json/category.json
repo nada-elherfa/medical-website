@@ -1,0 +1,29 @@
+{"category": [
+  {
+    "id":1,
+    "name":"dermatology",
+    "icon":"/assets/image/dermatology.png"
+  },
+  {
+    "id":2,
+    "name":"gastroenterology",
+    "icon":"/assets/image/stomach.png"
+  },{
+    "id":3,
+    "name":"hematology",
+    "icon":"/assets/image/hematology.png"
+  },{
+    "id":4,
+    "name":"neurology",
+    "icon":"/assets/image/neurology.png"
+  },{
+    "id":5,
+    "name":"ophthalmology",
+    "icon":"/assets/image/ophthalmology.png"
+  },{
+    "id":6,
+    "name":"pulmonology",
+    "icon":"/assets/image/pulmonology.png"
+  }
+
+]}
